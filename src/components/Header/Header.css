@@ -1,0 +1,165 @@
+/* Main Navbar */
+.main-navbar {
+  padding: 10px 0;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #000 !important;
+}
+
+/* Nav Links */
+.headerLink {
+  color: black !important;
+  margin-left: 20px;
+  position: relative;
+}
+
+.headerLink:first-child {
+  margin-left: 0;
+}
+
+.headerLink::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background-color: black;
+  left: 0;
+  bottom: -5px;
+  transition: width 0.3s ease-in-out;
+}
+
+.headerLink:hover::after {
+  width: 100%;
+}
+
+/* Search Form */
+.headerSearchForm {
+  margin: 0;
+}
+
+.headerInput {
+  padding: 5px 10px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  background: #f0efef;
+  min-width: 240px;
+}
+
+.headerInput input {
+  outline: none;
+  background: transparent;
+  padding: 5px;
+  width: 100%;
+  border: none;
+  caret-color: aqua;
+  font-size: 0.9rem;
+}
+
+.headerIcon {
+  cursor: pointer;
+  color: #070000;
+  margin-right: 5px;
+}
+
+/* Icons */
+.headerIconTwo {
+  cursor: pointer;
+  color: #070000;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.headerIconTwo svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Mobile Styles */
+@media (max-width: 991px) {
+  .main-navbar {
+    padding: 10px 15px;
+  }
+
+  .navbar-collapse {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+  }
+
+  .headerLink {
+    margin-left: 0;
+    padding: 12px 0;
+  }
+
+  .headerLink::after {
+    display: none;
+  }
+
+  .headerLink:hover {
+    color: #555 !important;
+    background-color: transparent;
+  }
+
+  .nav-actions {
+    flex-direction: column;
+    align-items: stretch !important;
+    width: 100%;
+    margin-top: 15px;
+    gap: 15px !important;
+  }
+
+  .headerSearchForm {
+    width: 100%;
+  }
+
+  .headerInput {
+    width: 100%;
+    min-width: unset;
+  }
+
+  .mobile-top-icons .headerIconTwo {
+    gap: 12px;
+  }
+
+  .mobile-top-icons .headerIconTwo svg {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 576px) {
+  .navbar-brand {
+    font-size: 1.25rem;
+  }
+}
+
+/* Top Header CSS */
+.topBtn {
+  border: none;
+  width: 100%;
+  padding: 10px;
+  background-color: black;
+  color: #ffffffd5;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.topBtn a {
+  color: #ffffff;
+  margin-left: 5px;
+  font-weight: 600;
+}
+
+@media (max-width: 576px) {
+  .topBtn {
+    font-size: 0.7rem;
+    padding: 8px 5px;
+  }
+}

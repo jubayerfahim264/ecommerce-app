@@ -1,0 +1,76 @@
+/* স্লাইডারের উচ্চতা ফিক্সড করা */
+.carousel-img {
+  height: 50vh; /* Screen height এর 50% */
+  object-fit: cover;
+  filter: brightness(
+    0.8
+  ); /* ইমেজকে কিছুটা ডার্ক করা যাতে টেক্সট ভালো দেখা যায় */
+}
+
+.carousel-image-wrapper {
+  position: relative;
+}
+
+/* টেক্সট এর ব্যাকগ্রাউন্ডে গ্লাস-মরফিজম ইফেক্ট */
+.custom-caption {
+  bottom: 15%; /* টেক্সটকে মাঝ বরাবর আনা */
+  background: rgba(255, 255, 255, 0.1); /* হালকা ট্রান্সপারেন্ট */
+  backdrop-filter: blur(10px); /* ব্লার ইফেক্ট */
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* টাইটেল স্টাইল */
+.custom-caption h1 {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+  font-size: 2rem;
+}
+.custom-caption p {
+  color: #fffdfd;
+  font-size: 1.1rem;
+}
+/* ইন্ডিকেটর (নিচের ডটগুলো) স্টাইল */
+.carousel-indicators [data-bs-target] {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #fff;
+  margin: 0 5px;
+}
+
+/* স্লাইড চেঞ্জ হওয়ার সময় এনিমেশন */
+.carousel-item {
+  transition:
+    transform 1.2s ease-in-out,
+    opacity 1s ease-in-out;
+}
+/* =================== */
+.heroList {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+.heroList ul {
+  list-style: none;
+  padding: 0;
+}
+.heroList ul li {
+  font-size: 0.9rem;
+  margin: 10px 0;
+}
+.heroList ul li a {
+  color: #080808;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.heroList ul li a:hover {
+  color: #ff5722;
+  text-decoration: underline;
+}
